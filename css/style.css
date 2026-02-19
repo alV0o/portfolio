@@ -1,0 +1,136 @@
+*{
+    margin:0;
+    padding: 0;
+}
+
+a, p{
+    text-decoration: none;
+    font-size: 24px;
+}
+
+h2{
+    font-size: 30px;
+}
+
+header{
+    background-color: #051F20;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-class{
+    display: flex;
+    gap: 20px;
+}
+
+.nav-class a{
+    background-color: #235347;
+    padding: 15px 25px;
+    color: #DAF1DE;
+    border-radius: 5px;
+    border: 1px solid;
+    border-color: #DAF1DE;
+    transition: all 0.3s ease;
+}
+
+.nav-class a:hover{
+    transform: scale(1.2);
+    background-color: #DAF1DE;
+    color: #235347;
+    border-color: #235347;
+}
+
+
+.author-info{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap:10px;
+    align-items: start;
+}
+
+.author-info img{
+    border-radius: 10px;
+}
+
+section{
+    background-color: #DAF1DE75;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 100px;
+    gap:20px;
+    padding-left: 200px;
+    padding-right: 200px;
+}
+
+/* 
+#051F20
+#0B2B26
+#163832
+#235347
+#8EB69B
+#DAF1DE
+*/
+
+.frame-class{
+    background-color: #8EB69B;
+    color: #051F20;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 25px;
+    box-shadow: 0 0 10px #0B2B26;
+    border: 1px solid #051F2050;
+    gap:20px;
+}
+
+.college-info{
+    position: absolute;
+    left: 0;
+    margin-left: 40px;
+    display: flex;
+    flex-direction: column;
+    color: #DAF1DE75;
+    align-items: center;    
+}
+
+.college-info h2{
+    font-size: 24px;
+}
+
+
+.competition-item:focus .hidden-item{
+    display: block;
+}
+
+.competition-item .hidden-item{
+    display: none;
+}
+
+.competition-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap:20px;
+}
+
+.competition-item{
+    background-color: #DAF1DE;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    max-width: 300px;
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+
+.competition-item:hover{
+    background-color: #235347;
+    color: #DAF1DE;
+}
