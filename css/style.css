@@ -273,9 +273,14 @@ section{
     display: inline-flex;
     align-items: center;
     background-color: #DAF1DE;
-    padding: 2px;
+    padding: 5px;
     border-radius: 25px;
     border: 2px #0B2B26 solid;
+    transition: 0.5s;
+}
+
+.url-class:hover{
+    border-radius: 10px;
 }
 
 .url-class:hover > .hidden-item{
