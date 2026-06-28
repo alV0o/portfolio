@@ -7,66 +7,133 @@
     <title>Document</title>
 </head>
 <body>
-    <header>
-        <div class="college-info">
-            <h2>Министерство образования</h2>
-            <h2>Свердловской области</h2>
-            <h2>ГАПОУ СО "ЕКТС"</h2>
-        </div>
-        <nav class="nav-class">
-            <a href="#">Работы</a>
-            <a href="#">Работы</a>
-            <a href="#">Работы</a>
-            <a href="#">Работы</a>
-        </nav>
-    </header>
     <main>
+        <aside>
+            <nav class="nav-class">
+                <a href="#">О себе</a>
+                <a href="#">Достижения</a>
+                <a href="#">Документы</a>
+                <a href="#">Работы</a>
+                <a href="#">Я - гражданин</a>
+            </nav>
+            <div class="college-info">
+                <h2>Министерство образования</h2>
+                <h2>Свердловской области</h2>
+                <h2>ГАПОУ СО "ЕКТС"</h2>
+            </div>
+            <div class="nav-symbol">
+                <img src="/img/japan_symbol_1.svg" alt="japan_symbol_1">
+            </div>
+        </aside>
         <section>
-            <div class="frame-class">
+            <div class="frame-class main-author-info">
                 <div class="author-info">
                     <div>
-                        <img alt="автор" src="/img/author.jpg">
+                        <img alt="автор" src="/img/author_2.jpg">
                     </div>
-                    <div>
-                        <p>Ворошилов Александр Константинович<br>Студент 3-го курса<br>Гений, миллиардер, плейбой, филантроп</p>
-                    </div>
+                    <p>Александр Ворошилов</p>
+                    
                 </div>
-                <div class="about-author">
-                    <h2>О себе</h2>
-                    <ul>
-                        <li>Текст</li>
-                        <li>Текст</li>
-                        <li>Текст</li>
-                        <li>Текст</li>
-                        <li>Текст</li>
-                    </ul>
+                <div class="stack-author">
+                    <p class="stack-tag">C#</p>
+                    <p class="stack-tag">C++</p>
+                    <p class="stack-tag">SQL</p>
+                    <p class="stack-tag">GIT</p>
+                    <p class="stack-tag">ROS2</p>
+                    <p class="stack-tag">PYTHON</p>    
+                </div>
+
+                
+            </div>
+            <div class="frame-class competition-container">
+                
+                <h2>Общие компетенции</h2>
+                <div>
+                    <button id="oc-prev-button" class="default-btn stack-tag">&lt;</button>
+                    <div id="oc-grid" class="competition-grid">
+                        <div class="competition-item" tabindex="0">
+                            <p class="comp-code">ОК 01</p>
+                        </div>
+                        <div class="competition-item" tabindex="0">
+                            <p class="comp-code">ОК 02</p>
+                        </div>
+                        <div class="competition-item" tabindex="0">
+                            <p class="comp-code">ОК 03</p>
+                        </div>
+                        <div class="competition-item" tabindex="0">
+                            <p class="comp-code">ОК 03</p>
+                        </div>
+                        <div class="competition-item" tabindex="0">
+                            <p class="comp-code">ОК 03</p>
+                        </div>
+                    </div>
+                    <button id="oc-next-button" class="default-btn stack-tag">></button>
+                </div>
+                <h2>Профессиональные компетенции</h2>
+                <div>
+                    <button id="pc-prev-button" class="default-btn stack-tag">&lt;</button>
+                    <div id="pc-grid" class="competition-grid">
+                        <div class="competition-item" tabindex="0">
+                            <p class="comp-code">ПК 1.1</p>
+                        </div>
+                        <div class="competition-item" tabindex="0">
+                            <p class="comp-code">ПК 1.2</p>
+                        </div>
+                        <div class="competition-item" tabindex="0">
+                            <p class="comp-code">ПК 1.5</p>
+                        </div>
+                        <div class="competition-item" tabindex="0">
+                            <p class="comp-code">ПК 1.5</p>
+                        </div>
+                        <div class="competition-item" tabindex="0">
+                            <p class="comp-code">ПК 1.5</p>
+                        </div>
+                    </div>
+                    <button id="pc-next-button" class="default-btn stack-tag">></button>
+                </div>
+
+            </div>
+            <div class="frame-class main-info">
+                <h2>Обо мне</h2>
+                <ul>
+                    <li class="stack-tag">Backend</li>
+                    <li class="stack-tag">Алгоритмы и ООП</li>
+                    <li class="stack-tag">Системное или прикладное?</li>
+                    <li class="stack-tag">Какая задача - такой стек</li>
+                    <li class="stack-tag">Какая музыка - такой код</li>
+                    <li class="stack-tag">Тимлид - кошка Клёпа</li>
+                </ul>
+            </div>
+            <div class="frame-class photo-container">
+            </div>
+            <div class="frame-class contact-info">
+                <h3>Контакты</h3>
+                <div>
+                    <a class="url-class" href="#">
+                        <img src="/img/document_search_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                        <p class="hidden-item">Telegram</p>
+                    </a>
+                    <a class="url-class" href="#">
+                        <img src="/img/flag_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                        <p class="hidden-item">GitHub</p>
+                    </a>
+                    <a class="url-class" href="#">
+                        <img src="/img/trophy_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                        <p class="hidden-item">Gmail</p>
+                    </a>
+                    <a class="url-class" href="#">
+                        <img src="/img/work_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                        <p class="hidden-item">Mail.ru</p>
+                    </a>
                 </div>
             </div>
-            <div class="frame-class">
-                <h2>Компетенции</h2>
-                <div class="competition-grid">
-                    <div class="competition-item" tabindex="0">
-                        <p>ОК 01</p>
-                        <p class="hidden-item">Выбирать способы решения задач профессиональной деятельности применительно к различным контекстам</p>
-                    </div>
-                    <div class="competition-item" tabindex="0">
-                        <p>ОК 01</p>
-                        <p class="hidden-item">Выбирать способы решения задач профессиональной деятельности применительно к различным контекстам</p>
-                    </div>
-                    <div class="competition-item" tabindex="0">
-                        <p>ОК 01</p>
-                        <p class="hidden-item">Выбирать способы решения задач профессиональной деятельности применительно к различным контекстам</p>
-                    </div>
-                    <div class="competition-item" tabindex="0">
-                        <p>ОК 01</p>
-                        <p class="hidden-item">Выбирать способы решения задач профессиональной деятельности применительно к различным контекстам</p>
-                    </div>
-                </div>
+            <div class="frame-class micro-info">
+                <p class="stack-tag">Программист</p>
+                <p class="stack-tag">Студент</p>
+                <p class="stack-tag">Меломан</p>
             </div>
         </section>
     </main>
-    <footer>
-
-    </footer>
+    <script src="/js/script.js"></script>
 </body>
 </html>
