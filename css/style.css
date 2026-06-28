@@ -177,6 +177,15 @@ section{
     padding: 10px;
     border-radius: 5px;
     border: #235347 solid 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.competition-item:hover,
+.competition-item:focus-visible{
+    background-color: #235347;
+    color: #DAF1DE;
+    outline: none;
 }
 
 .micro-info{
@@ -236,7 +245,7 @@ section{
 .photo-container{
     grid-column: span 2;
     grid-row: span 2;
-    background-image: url(/img/klepa.jpg);
+    background-image: url(../img/klepa.jpg);
     background-position: center;
     background-size: cover;
     border: #235347 2px solid;
@@ -300,4 +309,245 @@ section{
 .default-btn:hover{
     background-color: #235347;
     color: #DAF1DE;
+}
+
+.default-btn:disabled{
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.default-btn:disabled:hover{
+    background-color: #DAF1DE;
+    color: #235347;
+}
+
+body.modal-open{
+    overflow: hidden;
+}
+
+.comp-modal{
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.comp-modal[hidden]{
+    display: none;
+}
+
+.comp-modal-backdrop{
+    position: absolute;
+    inset: 0;
+    background-color: #051F20cc;
+}
+
+.comp-modal-dialog{
+    position: relative;
+    z-index: 1;
+    width: min(640px, 100%);
+    max-height: 80vh;
+    overflow-y: auto;
+    background-color: #DAF1DE;
+    color: #051F20;
+    border: 2px solid #235347;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 0 30px #0B2B26;
+}
+
+.comp-modal-close{
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    line-height: 1;
+    padding: 0;
+}
+
+.comp-modal-code{
+    font-size: 28px;
+    font-weight: bold;
+    color: #235347;
+    margin-bottom: 20px;
+    padding-right: 40px;
+}
+
+.comp-modal-detail{
+    font-size: 22px;
+    line-height: 1.5;
+    color: #0B2B26;
+}
+
+.nav-class a.nav-active{
+    background-color: #DAF1DE;
+    color: #235347;
+    border-color: #235347;
+}
+
+.page-header{
+    grid-column: 1 / -1;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.page-header h2{
+    color: #0B2B26;
+}
+
+.page-subtitle{
+    font-size: 20px;
+    color: #0B2B26;
+    line-height: 1.4;
+}
+
+.gallery-grid{
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 60px;
+    width: 100%;
+}
+
+.gallery-card{
+    align-items: flex-start;
+    padding: 20px;
+    width: 100%;
+    gap: 12px;
+}
+
+.gallery-card h3{
+    font-size: 22px;
+    color: #0B2B26;
+}
+
+.gallery-placeholder{
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    background-color: #DAF1DE;
+    border: none;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #23534780;
+    font-size: 18px;
+    overflow: hidden;
+}
+
+.gallery-placeholder img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.gallery-desc{
+    font-size: 18px;
+    line-height: 1.4;
+    color: #0B2B26;
+}
+
+.gallery-tag{
+    font-size: 16px;
+}
+
+.gallery-tags{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.gallery-card--work{
+    min-height: 100%;
+}
+
+.gallery-link{
+    margin-top: auto;
+    padding: 8px 16px;
+}
+
+.gallery-link .hidden-item{
+    max-width: none;
+    opacity: 1;
+}
+
+.citizen-feed{
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 100%;
+    padding-bottom: 20px;
+}
+
+.citizen-block{
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 30px;
+    align-items: center;
+    width: 100%;
+    padding: 30px;
+}
+
+.citizen-block--reverse .citizen-block-media{
+    order: 2;
+}
+
+.citizen-block--reverse .citizen-block-info{
+    order: 1;
+}
+
+.citizen-block-media,
+.citizen-block-info{
+    width: 100%;
+}
+
+.citizen-block-info{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.citizen-block-info h3{
+    font-size: 26px;
+    color: #0B2B26;
+    line-height: 1.3;
+}
+
+.citizen-desc{
+    font-size: 20px;
+    line-height: 1.5;
+    color: #0B2B26;
+}
+
+.citizen-placeholder{
+    width: 100%;
+    min-height: 280px;
+    aspect-ratio: 4 / 3;
+    background-color: #DAF1DE;
+    border: none;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #23534780;
+    font-size: 20px;
+    overflow: hidden;
+}
+
+.citizen-placeholder img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 13px;
 }
